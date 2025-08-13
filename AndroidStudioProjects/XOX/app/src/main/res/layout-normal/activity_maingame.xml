@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/maingame"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA"
+    tools:context=".maingame">
+
+    <!-- Player Names and VS -->
+
+    <TextView
+        android:id="@+id/p1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="73dp"
+        android:text="Player1"
+        android:textColor="#F44336"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginStart="34dp"
+
+
+        app:layout_constraintStart_toStartOf="parent"
+
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Game Grid -->
+    <TextView
+        android:id="@+id/vsText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="80dp"
+        android:text="VS"
+        android:textColor="#4CAF50"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/p1"
+        app:layout_constraintStart_toEndOf="@id/p1"
+
+        app:layout_constraintTop_toTopOf="@id/p1"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <TextView
+        android:id="@+id/p2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Player2"
+        android:textColor="#2196F3"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/vsText"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.637"
+        app:layout_constraintStart_toEndOf="@id/vsText"
+        app:layout_constraintTop_toTopOf="@id/vsText"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/gridContainer"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:layout_marginTop="40dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="4dp"
+        app:cardBackgroundColor="@android:color/white"
+        app:layout_constraintTop_toBottomOf="@id/p1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <GridLayout
+            android:id="@+id/gridLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:alignmentMode="alignMargins"
+            android:columnCount="3"
+            android:padding="12dp"
+            android:rowCount="3"
+
+            android:useDefaultMargins="true">
+
+            <!-- 9 buttons -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/b1"
+                style="@style/GridButton" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/b2"
+                style="@style/GridButton" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/b3"
+                style="@style/GridButton" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/b4"
+                style="@style/GridButton" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/b5"
+                style="@style/GridButton" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/b6"
+                style="@style/GridButton" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/b7"
+                style="@style/GridButton" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/b8"
+                style="@style/GridButton" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/b9"
+                style="@style/GridButton" />
+        </GridLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Restart Button -->
+
+    <!-- Home Button -->
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/restart"
+        android:layout_width="0dp"
+        android:layout_height="55dp"
+        android:layout_marginTop="104dp"
+        android:background="@drawable/forbtn"
+        android:text="Restart"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.506"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/gridContainer"
+        app:layout_constraintWidth_percent="0.6" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/home"
+        android:layout_width="0dp"
+        android:layout_height="55dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/forbtn"
+        android:text="Home"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/restart"
+        app:layout_constraintVertical_bias="0.116"
+        app:layout_constraintWidth_percent="0.6" />
+</androidx.constraintlayout.widget.ConstraintLayout>
